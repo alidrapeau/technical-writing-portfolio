@@ -4,7 +4,7 @@
 
 JSONPlaceholder is a free, fake online REST API used for testing and practicing API requests.
 
-This documentation explains how to retrieve posts using the JSONPlaceholder API. It covers the base URL, endpoints, HTTP methods, request examples, and JSON responses.
+This documentation explains how to retrieve posts using the JSONPlaceholder API. It covers the base URL, endpoints, HTTP methods, request examples, JSON responses, and basic troubleshooting.
 
 ## Full Documentation
 
