@@ -12,6 +12,8 @@ The `docs` folder contains the following projects:
 
 - **Windows 11 File Backup Procedure** – A step-by-step guide to backing up files to an external USB drive.
 - **JSONPlaceholder API Documentation** – Beginner-friendly documentation covering API endpoints, HTTP methods, JSON responses, and troubleshooting.
+  - [View Markdown Documentation](JSONPlaceholder-API-Documentation.md)
+  - [View PDF Documentation](JSONPlaceholder-API-Documentation.pdf)
 
 ## Tools and Technologies
 
