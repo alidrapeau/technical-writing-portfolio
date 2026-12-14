@@ -10,6 +10,7 @@ I am an aspiring technical writer with an interest in software, IT, and technica
 
 Explore my technical writing projects:
 
+- [TaskTrack Troubleshooting Knowledge Base](TaskTrack-Troubleshooting-Knowledge-Base.pdf) – A troubleshooting guide covering common application issues, including tasks not saving, application freezing, missing notifications, and login problems.
 - [Windows 11 File Backup Procedure](Windows-11-File-Backup-Procedure.pdf) – A step-by-step guide to backing up files to an external USB drive.
 - [JSONPlaceholder API Documentation](JSONPlaceholder-API-Documentation.pdf) – Beginner-friendly documentation covering API endpoints, HTTP methods, JSON responses, and troubleshooting.
 - [GitHub Beginner's Guide](https://aliciadrapeau.hashnode.dev/getting-started-with-github-a-beginner-s-guide-to-repositories-and-commits) – An introduction to repositories, commits, and basic GitHub workflows.
